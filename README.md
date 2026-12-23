@@ -1,4 +1,4 @@
-# Hola, soy Otoniel Pérez 👋
+# Hola, soy Otoniel Perez 👋
 
 Desarrollo **aplicaciones móviles, sistemas web y videojuegos**. Me gusta resolver problemas concretos: que un veterinario no pierda el historial de una mascota o que una farmacia sepa qué le falta en el estante.
 
